@@ -1,0 +1,23 @@
+.section-title {
+  margin-top: 2rem;
+  margin-bottom: var(--space-lg);
+}
+
+.section-title--center {
+  text-align: center;
+}
+
+.section-title--left {
+  text-align: left;
+}
+
+.section-title__main {
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.section-title__sub {
+  color: var(--color-text-light);
+  font-size: 1.1rem;
+}

@@ -1,0 +1,31 @@
+.cta {
+  padding: var(--space-lg) 5%;
+  background: linear-gradient(135deg, rgba(9, 63, 180, 0.05), rgba(9, 63, 180, 0.1));
+  text-align: center;
+}
+
+.cta__container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: var(--color-white);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.cta__headline {
+  font-size: 2.2rem;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+.cta__subheadline {
+  color: var(--color-text-light);
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.cta__action {
+  display: flex;
+  justify-content: center;
+}
