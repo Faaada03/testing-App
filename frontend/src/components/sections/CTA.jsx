@@ -5,8 +5,12 @@ const CTA = () => {
   return (
     <section className="cta">
       <div className="cta__container">
-        <h2 className="cta__headline">Ready to Upgrade Your Photography Experience?</h2>
-        <p className="cta__subheadline">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Booking sekarang dan nikmati fasilitas terbaik.</p>
+        <h2 className="cta__headline">Siap Wujudkan Konten Impianmu?</h2>
+        <p className="cta__subheadline">
+          Bergabung bersama kreator, fotografer, dan videografer 
+          yang sudah mempercayai Smart Studio. Daftar sekarang dan dapatkan 
+          akses ke semua layanan kami.
+        </p>
         <div className="cta__action">
           <Button variant="primary">Mulai Sekarang</Button>
         </div>

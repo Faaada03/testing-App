@@ -3,16 +3,35 @@ import '../../styles/sections/howItWorks.css';
 
 const HowItWorks = () => {
   const steps = [
-    { id: 1, title: "Login / Daftar Akun", desc: "Masuk atau buat akun untuk mulai menggunakan layanan kami." },
-    { id: 2, title: "Pilih Layanan", desc: "Pilih kebutuhanmu: sewa kamera, beli kamera, atau booking studio." },
-    { id: 3, title: "Tentukan Jadwal & Detail", desc: "Atur tanggal sewa, waktu studio, atau pilih produk yang ingin dibeli." },
-    { id: 4, title: "Lakukan Transaksi", desc: "Selesaikan pembayaran dengan mudah dan pesananmu langsung diproses." }
+    { 
+      id: 1, 
+      title: "Login / Daftar Akun", 
+      desc: "Buat akun gratis dalam hitungan menit. Cukup isi nama, email, dan password — kamu langsung bisa menikmati semua layanan Smart Studio." 
+    },
+    { 
+      id: 2, 
+      title: "Pilih Layanan", 
+      desc: "Tentukan kebutuhanmu: sewa kamera untuk proyek, booking studio untuk sesi foto, atau beli peralatan fotografi impianmu." 
+    },
+    { 
+      id: 3, 
+      title: "Tentukan Jadwal & Detail", 
+      desc: "Atur tanggal dan durasi sewa, pilih slot waktu studio yang tersedia, atau tentukan spesifikasi kamera yang ingin dibeli." 
+    },
+    { 
+      id: 4, 
+      title: "Lakukan Transaksi", 
+      desc: "Selesaikan pembayaran dengan aman melalui berbagai metode yang tersedia. Konfirmasi pesanan langsung kamu terima via email." 
+    }
   ];
 
   return (
     <section id="how-it-works" className="how-it-works">
       <div className="how-it-works__container">
-        <SectionTitle title="How It Works" />
+        <SectionTitle 
+          title="Cara Kerja" 
+          subtitle="Mulai gunakan Smart Studio dalam 4 langkah mudah"
+        />
         <div className="how-it-works__steps">
           {steps.map((step, index) => (
             <div className="step" key={step.id}>

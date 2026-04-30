@@ -1,6 +1,7 @@
 import { useNavigation } from '../../hook/useNavigation';
 import Button from '../composite/Button';
 import '../../styles/layout/navbar.css';
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
   const { isOpen, toggleMenu } = useNavigation();
@@ -25,8 +26,13 @@ const Navbar = () => {
             <li><a href="#how-it-works" onClick={toggleMenu}>How It Works</a></li>
           </ul>
           <div className="navbar__actions">
-            <Button variant="secondary">Login</Button>
-            <Button variant="primary">Register</Button>
+            <Link to="/user/login">
+              <Button variant="secondary">Login</Button>
+            </Link>
+
+            <Link to="/user/register">
+              <Button variant="primary">Register</Button>
+            </Link>
           </div>
         </div>
       </div>
